@@ -1,2 +1,2 @@
 eth-brownie>=1.9.6,<2.0.0
-vyper==0.2.2
+vyper==0.4.3rc1
